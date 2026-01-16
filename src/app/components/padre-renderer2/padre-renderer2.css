@@ -1,0 +1,19 @@
+.fondo-rojo {
+    background-color: brown;
+}
+
+.borde-redondeado {
+    border-radius: 10px;
+}
+
+.crear-padding {
+    padding: 20px;
+}
+
+.fondo-amarillo {
+    background-color: yellow;
+}
+
+.letra-blanca {
+    color: white;
+}

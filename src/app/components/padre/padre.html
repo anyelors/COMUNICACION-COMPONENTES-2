@@ -1,0 +1,14 @@
+<div class="cuadrado">
+
+    <app-hijo #h1 [color]="colorHijo1" [nombre]="'Hijo 1'"></app-hijo>
+    <app-hijo #h2 [color]="colorHijo2" [nombre]="'Hijo 2'"></app-hijo>
+
+
+    <button (click) = "espiarHijo1()">espiar hijo 1</button>
+    <button (click) = "espiarHijo2()">espiar hijo 2</button>
+
+    <p>Mesaje proviniente de ejecutar un método del hijo: {{mensaje}}</p>
+
+
+
+</div>
